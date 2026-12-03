@@ -64,7 +64,7 @@ streamlit run app.py
 
 ## 🌐 Live Application
 
-[Click here to view the Live App](YOUR-STREAMLIT-APP-URL)
+[Click here to view the Live App](https://personal-expense-tracker-ruxod7xs8ewxen7kx3pjxy.streamlit.app/)
 
 
 ## 👩‍💻 Author
