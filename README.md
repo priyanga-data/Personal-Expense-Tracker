@@ -60,7 +60,18 @@ streamlit run app.py
 
 ## 📸 Application Screenshot
 
-![Personal Expense Tracker Dashboard](screenshots/dashboard.png)
+![Personal Expense Tracker Dashboard]
+### 1. Dashboard
+![Dashboard](Dashboard.png)
+
+### 2. Expense Analysis
+![Expense Analysis](expense_analysis.png)
+
+### 3. Financial Analysis
+![Financial Analysis](financial_analysis.png)
+
+### 3. Budget Management
+![Budget Management](budget_management.png)
 
 ## 🌐 Live Application
 
