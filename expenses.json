@@ -1,0 +1,77 @@
+[
+    {
+        "category": "Food",
+        "amount": 250.0,
+        "date": null
+    },
+    {
+        "category": "Travel",
+        "amount": 150.0,
+        "date": null
+    },
+    {
+        "category": "Shopping",
+        "amount": 500.0,
+        "date": null
+    },
+    {
+        "category": "Food",
+        "amount": 100.0,
+        "date": null
+    },
+    {
+        "category": "Food",
+        "amount": 250.0,
+        "date": null
+    },
+    {
+        "category": "Travel",
+        "amount": 100.0,
+        "date": null
+    },
+    {
+        "category": "Food",
+        "amount": 170.0,
+        "date": null
+    },
+    {
+        "category": "Travel",
+        "amount": 800.0,
+        "date": null
+    },
+    {
+        "category": "Food",
+        "amount": 90.0,
+        "date": null
+    },
+    {
+        "category": "Food",
+        "amount": 760.0,
+        "date": null
+    },
+    {
+        "category": "Food",
+        "amount": 100.0,
+        "date": null
+    },
+    {
+        "category": "Travel",
+        "amount": 500.0,
+        "date": null
+    },
+    {
+        "category": "Food",
+        "amount": 50.0,
+        "date": "2026-12-02"
+    },
+    {
+        "category": "Food",
+        "amount": 160.0,
+        "date": "2026-12-03"
+    },
+    {
+        "category": "Shopping",
+        "amount": 500.0,
+        "date": "2026-12-02"
+    }
+]
