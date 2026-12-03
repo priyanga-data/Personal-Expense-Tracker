@@ -67,7 +67,7 @@ streamlit run app.py
 [Click here to view the Live App](https://personal-expense-tracker-ruxod7xs8ewxen7kx3pjxy.streamlit.app/)
 
 
-## 👩‍💻 Author
+
 ## 👩‍💻 Author
 
 **Priyanga S**
