@@ -68,4 +68,10 @@ streamlit run app.py
 
 
 ## 👩‍💻 Author
-Priyanga S
+## 👩‍💻 Author
+
+**Priyanga S**
+
+B.Tech – Information Technology
+
+Developed using Python and Streamlit.
